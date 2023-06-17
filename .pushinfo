@@ -1,0 +1,7 @@
+{
+  "name": "randomtest-experiments-2023",
+  "tech": "experiments",
+  "year": 2023,
+  "commitDate": "17-06-2023-20-58-03",
+  "description": "Экспериментальная песочница для различных тестов на Rust"
+}
